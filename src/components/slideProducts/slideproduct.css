@@ -1,0 +1,146 @@
+:root{
+    --main_color:#0090f0;
+    --p_color:#7b7b7b;
+    --bg_color:#f3f3f3;
+    --white_color:#fff;
+    --color_heading:#253237;
+    --border_color:#d6d6d6d5;
+
+
+}
+.container{
+    padding-top: 40px;
+}
+.top_slide{
+position: relative;
+margin-bottom: 20px;
+border-bottom: 1px solid var(--border_color);
+padding: 30px 30px 20px 0;
+
+}
+.top_slide::after{
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    width: 100%;
+    height: 2px;
+    background: var(--main_color);
+}
+
+.top_slide h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--main_color);
+  text-transform: capitalize;
+  margin-bottom: 8px;
+  position: relative;
+}
+
+.top_slide p {
+  font-size: 15px;
+  color: var(--p_color);
+  font-weight: 400;
+  line-height: 1.5;
+}
+.product {
+  width: 220px;
+  border: 1px solid var(--border_color);
+  border-radius: 5px;
+  padding: 25px 15px ;
+  text-align: center;
+  transition:  0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.product:hover {
+  border-color:  var(--main_color);
+  box-shadow: 7px 7px 7px #4119033b;
+  
+}
+
+.img_product {
+ position: relative;
+  width: 100%;
+  height: 180px;
+  padding: 0 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img_product img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background: #fff;
+}
+
+.name_product {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.4;
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.stars {
+    margin: 15px 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  width: 100%;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.stars svg {
+  color: #ffc107;
+  font-size: 14px;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  
+}
+
+.icons {
+    position: absolute;
+    top: 40%;
+  display: flex;
+  transform: translateY(-50%);
+  flex-direction: column;
+ right: -50px;
+
+  gap: 5px;
+  transition: 0.3s;
+  
+}
+.product:hover .icons {
+  right: 10px;
+  opacity: 1;
+}
+
+.icons span {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:var(--bg_color);
+  border-radius: 50%;
+  cursor: pointer;
+  }
+
+.icons span:hover {
+  background-color: #ff6b00;
+  color: #fff;
+}
